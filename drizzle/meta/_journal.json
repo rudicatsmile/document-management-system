@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1796097801934,
+      "tag": "0000_useful_raza",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1796097856901,
+      "tag": "0001_fulltext_teks_ocr",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1796134643167,
+      "tag": "0002_slippery_lady_deathstrike",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1796136263287,
+      "tag": "0003_jazzy_wild_pack",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1796170481739,
+      "tag": "0004_wandering_starjammers",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1796172287903,
+      "tag": "0005_fluffy_lenny_balinger",
+      "breakpoints": true
+    }
+  ]
+}

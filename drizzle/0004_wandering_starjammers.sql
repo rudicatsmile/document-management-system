@@ -1,0 +1,1 @@
+ALTER TABLE `pengguna` ADD `foto_profil` varchar(255);
